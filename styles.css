@@ -578,7 +578,7 @@ img { max-width: 100%; }
   justify-self: center;
   width: calc(50% - 10px);
 }
-#pencil { scroll-margin-top: 40px; } /* the pill lands here, like .playback */
+#links { scroll-margin-top: 40px; } /* the pill lands here, like .playback */
 
 /* ---------- Content pages (legal / support) ---------- */
 
